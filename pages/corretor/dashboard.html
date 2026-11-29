@@ -14,12 +14,17 @@
   <header id="app-header" class="app-header"></header>
 
   <main class="container spacer-topo">
-    <div class="flex-entre">
+    <div class="flex-entre" style="flex-wrap: wrap; gap: 12px;">
       <div>
         <h1>Meus imóveis</h1>
         <p class="texto-suave">Cadastre, edite e acompanhe o status dos seus imóveis.</p>
       </div>
-      <a class="btn btn-primario" href="imovel-form.html">+ Novo imóvel</a>
+      <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center;">
+        <a class="btn btn-secundario" href="../detalhesImovel.html">Detalhes do Imóvel</a>
+        <a class="btn btn-secundario" href="../agendaVisita.html">Agendar Visita</a>
+        <a class="btn btn-secundario" href="../historicoVisitas.html">Histórico de Visitas</a>
+        <a class="btn btn-primario" href="imovel-form.html">+ Novo imóvel</a>
+      </div>
     </div>
 
     <div id="grade-meus-imoveis" class="grade-meus-imoveis spacer-topo"></div>
