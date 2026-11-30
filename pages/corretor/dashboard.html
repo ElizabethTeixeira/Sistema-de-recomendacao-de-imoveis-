@@ -4,26 +4,85 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Meus imóveis · Corretor</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://googleapis.com" />
+  <link href="https://googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../../assets/css/variables.css" />
   <link rel="stylesheet" href="../../assets/css/global.css" />
   <link rel="stylesheet" href="./dashboard.css" />
+  <style>
+    .barra-acoes-corretor {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+    .btn-painel {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-weight: 500;
+      font-size: 0.92rem;
+      text-decoration: none;
+      border: 1.5px solid transparent;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.06);
+      transition: transform 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease;
+    }
+    .btn-painel:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 14px rgba(15, 23, 42, 0.12);
+    }
+    .btn-detalhes {
+      background-color: #eff6ff;
+      color: #1d4ed8;
+      border-color: #bfdbfe;
+    }
+    .btn-detalhes:hover {
+      background-color: #dbeafe;
+    }
+    .btn-agendar {
+      background-color: #ecfdf5;
+      color: #047857;
+      border-color: #a7f3d0;
+    }
+    .btn-agendar:hover {
+      background-color: #d1fae5;
+    }
+    .btn-historico {
+      background-color: #f5f3ff;
+      color: #6d28d9;
+      border-color: #ddd6fe;
+    }
+    .btn-historico:hover {
+      background-color: #ede9fe;
+    }
+    .btn-novo-imovel {
+      background: linear-gradient(135deg, #2563eb, #1d4ed8);
+      color: #ffffff;
+      font-weight: 700;
+      box-shadow: 0 4px 10px rgba(37, 99, 235, 0.25);
+    }
+    .btn-novo-imovel:hover {
+      background: linear-gradient(135deg, #1d4ed8, #1e40af);
+      box-shadow: 0 6px 16px rgba(37, 99, 235, 0.35);
+    }
+  </style>
 </head>
 <body>
   <header id="app-header" class="app-header"></header>
 
   <main class="container spacer-topo">
-    <div class="flex-entre" style="flex-wrap: wrap; gap: 12px;">
+    <div class="flex-entre" style="flex-wrap: wrap; gap: 16px;">
       <div>
         <h1>Meus imóveis</h1>
         <p class="texto-suave">Cadastre, edite e acompanhe o status dos seus imóveis.</p>
       </div>
-      <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center;">
-        <a class="btn btn-secundario" href="../detalhesImovel.html">Detalhes do Imóvel</a>
-        <a class="btn btn-secundario" href="../agendaVisita.html">Agendar Visita</a>
-        <a class="btn btn-secundario" href="../historicoVisitas.html">Histórico de Visitas</a>
-        <a class="btn btn-primario" href="imovel-form.html">+ Novo imóvel</a>
+      <div class="barra-acoes-corretor">
+        <a class="btn-painel btn-detalhes" href="../detalhesImovel.html">🏠 Detalhes do Imóvel</a>
+        <a class="btn-painel btn-agendar" href="../agendaVisita.html">📅 Agendar Visita</a>
+        <a class="btn-painel btn-historico" href="../historicoVisitas.html">📋 Histórico de Visitas</a>
+        <a class="btn-painel btn-novo-imovel" href="imovel-form.html">➕ Novo imóvel</a>
       </div>
     </div>
 
