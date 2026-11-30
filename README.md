@@ -1,4 +1,4 @@
-<h1>ACESSE O IMOBMACH</h1>
+<h1>ACESSE O IMOBMATCH</h1>
 https://elizabethteixeira.github.io/Sistema-de-recomendacao-de-imoveis-/
 
 # ImobMatch — Sistema de Recomendação de Imóveis
