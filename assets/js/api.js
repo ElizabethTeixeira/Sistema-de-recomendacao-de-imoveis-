@@ -1,5 +1,5 @@
 // Configuração central de conexão do Front-end com o Back-end (ImobMatch)
-const API_BASE_URL = 'http://localhost:3000';
+const API_BASE_URL = 'https://backend-sistema-de-recomendacao-de.onrender.com';
 
 async function chamarApi(rota, opcoes = {}) {
   const url = `${API_BASE_URL}${rota}`;
