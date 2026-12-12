@@ -9,7 +9,7 @@ function iniciarFavoritos() {
   if (!grade) return;
 
   const sessao = typeof obterSessao === 'function' ? obterSessao() : null;
-  const chave = imobmatch_favoritos_${sessao ? sessao.id : 'visitante'};
+  const chave = 'imobmatch_favoritos_' + (sessao ? sessao.id : 'visitante');
   const ler = () => JSON.parse(localStorage.getItem(chave) || '[]');
   const salvar = (lista) => localStorage.setItem(chave, JSON.stringify(lista));
 
