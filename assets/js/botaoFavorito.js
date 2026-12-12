@@ -4,7 +4,7 @@ function alternarCoracaoFavorito(botaoElement, imovelId) {
   return favoritado;
 }
 
-document.addEventListener('DOMContentLoaded', () => {
+function iniciarFavoritos() {
   const grade = document.getElementById('grade-imoveis');
   if (!grade) return;
 
@@ -49,5 +49,12 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   new MutationObserver(aplicarBotoes).observe(grade, { childList: true });
-  setTimeout(aplicarBotoes, 300);
-});
+  setInterval(aplicarBotoes, 500);
+  aplicarBotoes();
+}
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', iniciarFavoritos);
+} else {
+  iniciarFavoritos();
+}
